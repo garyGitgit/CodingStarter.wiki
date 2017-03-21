@@ -24,20 +24,31 @@
 **2. easy-to-learn UI** <br>
 **3. competition with other groups** <br>
 
-+ Roles <br>
-**Noh Sang-woo - Server** <br>
-**Lee Ye-Jun - UI, UX, Design** <br>
++ Goal <br>
+**1. To be the first app for learning coding** <br>
+**2. To be the pre-learning app for freshmen in Software Dept. of Gachon Univ.**
 
+### Roles
+Name   |  Role
+------ | ------
+Noh Sang-woo | Server
+Lee Ye-Jun | UI, UX, Design
+
+
+### Plan
+YY/MM/DD     |   Plan
+-------   | -----------
+17/03/23 | proposal presentation
+~ 17/03/31 | contents and UI concept
+~ 17/05/17 | implementation of basic functions
+17/05/18 | mid presentation
+~ final presentation | implementation of contents & design 
+17/06/?? | final presentation
++ ** (2017/3/23)** <br>
++ ** (2017/5/18)** <br>
++ ** (2017/6)** <br>
 
 ### Progress 
-
-
-
-
-§Make a wiki page and post your proposal/progress in the web page
-§(One of your team members) post the URL of your page on the e-class (Due: 3/23 Thu)
-+ Your proposal must include
-§Contents (in details)
-§Key features (advantages)
-§Roles of each member (which person in the team is going to assume primary responsibility for which parts of the project (including the proposal, final report, and presentation)
-§Your time line!! - make sure to clearly indicate how half the project will be done by mid-term progress presentation (5/18)
+1 | 2
+--- | --- 
+aaa | aaa
