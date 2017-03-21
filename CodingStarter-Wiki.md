@@ -3,6 +3,11 @@
 ### Title
 CodingStarter
 
+### Why do we have to study coding? (News)
+[1. Coding is essential](http://biz.chosun.com/site/data/html_dir/2014/05/13/2014051302941.html) <br>
+[2. Coding for preliminary school students](http://slowalk.tistory.com/2462)
+
+
 ### Proposal
 
 + **Brief Description** <br>
