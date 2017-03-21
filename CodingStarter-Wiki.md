@@ -6,7 +6,7 @@
 Noh Sang-woo(sw79899@gmail.com), Lee Ye-jun(yejoon3117@naver.com) <br>
 
 + **Brief Description** <br>
-CodingStarter is an Android application project, which is made for Korean middle/high students and beginners in programming. CodingStarter has basic **C** and **Java** curriculum contents, and you can learn basic C and Java easily on your hands. You can upgrade your level while learning the courses and solving quiz from other users. <br>⭐️ **Be the best in your group and make your group as a top one among other groups!** :star:.
+CodingStarter is an Android application project, which is made for Korean middle/high students and beginners in programming. CodingStarter has basic **C** and **Java** curriculum contents, and you can learn basic C and Java easily on your hands. You can upgrade your level while learning the courses and solving quiz from other users. <br>⭐️ **Be the best in your group and make your group as a top one among other groups!** :star:
 
 + **Target Users** <br>
 Middle school/high school students and all beginners for programming in Korea
