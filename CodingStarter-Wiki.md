@@ -5,9 +5,6 @@ CodingStarter
 
 ### Proposal
 
-+ **Developer Information** <br>
-Noh Sang-woo(sw79899@gmail.com), Lee Ye-jun(yejoon3117@naver.com) <br>
-
 + **Brief Description** <br>
 CodingStarter is an Android application project, which is made for Korean middle/high students and beginners in programming. CodingStarter has basic **C** and **Java** curriculum contents, and you can learn basic C and Java easily on your hands. You can upgrade your level while learning the courses and solving quiz from other users. <br>⭐️ **Be the best in your group and make your group as a top one among other groups!** :star:
 
@@ -21,9 +18,9 @@ Middle school/high school students and all beginners for programming in Korea
   4. rewards - medals by progress (🎖 🥇 🥈 🥉) & individuals and groups ranking <br>
 
 + **Key Features**
-  1. easy-to-learn contents <br>
-  2. easy-to-learn UI <br>
-  3. competition with other groups <br>
+  1. Easy-to-learn contents <br>
+  2. Easy-to-learn UI <br>
+  3. Competition with other groups <br>
 
 + **Goal**
   1. To be the first app for learning coding <br>
@@ -36,24 +33,22 @@ Middle school/high school students and all beginners for programming in Korea
 4. Free hosting server
 
 
-### Roles
-Name         |  Role
-------       | ------
-Noh Sang-woo | Server
-Lee Ye-Jun   | UI, UX, Design
+### Developers
+  + Noh Sang-woo(*sw79899@gmail.com*) : Server <br>
+  + Lee Ye-Jun(*yejoon3117@naver.com*) : UI, UX, Design
 
 
 ### Plan
-YY/MM/DD             |   Plan
+YY/MM/DD             |   To Do
 -------              | -----------
-17/03/23             | proposal presentation
-~ 17/03/31           | contents and UI concept
-~ 17/05/17           | implementation of basic functions
-17/05/18             | mid presentation
-~ final presentation | implementation of contents & design 
-17/06/??             | final presentation
+17/03/23             | Proposal presentation
+~ 17/03/31           | Contents and UI concept
+~ 17/05/17           | Implementation of basic functions
+17/05/18             | Mid presentation
+~ final presentation | Implementation of contents & design 
+17/06/??             | Final presentation
 
 ### Progress 
-YY/MM/DD          |   Work
+YY/MM/DD          |   Done
 -------           | -----------
 17/03/21          | create GitHub repository and Github Wiki
