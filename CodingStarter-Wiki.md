@@ -1,5 +1,5 @@
 ### Logo
-<img src="http://cfile28.uf.tistory.com/image/2247293458D11CA41A6175" width="100" height="100"> <br> 
+<img src="http://cfile28.uf.tistory.com/image/2247293458D11CA41A6175" width="100" height="100"> <i>designed by Lee Ye-Jun</i><br> 
 ### Title
 CodingStarter
 
