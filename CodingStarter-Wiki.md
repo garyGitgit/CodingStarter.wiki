@@ -46,12 +46,12 @@ Middle school/high school students and all beginners for programming in Korea
 ### Plan
 YY/MM/DD             |   To Do
 -------              | -----------
-17/03/23             | Proposal presentation
+17/03/23             | Proposal presentation (Ye-jun Lee)
 ~ 17/03/31           | Contents and UI concept
 ~ 17/05/17           | Implementation of basic functions
-17/05/18             | Mid presentation
-~ final presentation | Implementation of contents & design 
-17/06/??             | Final presentation
+17/05/18             | Mid presentation (Sang-woo Noh)
+~ final presentation | Implementation of contents & design / debugging and testing
+final presentation   | Final presentation (Ye-jun Lee), final report (Sang-woo Noh)
 
 ### Progress 
 YY/MM/DD          |   Done
