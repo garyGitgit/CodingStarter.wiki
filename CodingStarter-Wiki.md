@@ -58,10 +58,10 @@ YY/MM/DD         |   To Do
 -------          | -----------
 ~17/04/19        | Completion of design concept and prototype of UI (Sang-woo, Ye-jun)
 ~17/04/30 (w1)   | Completion of design of 6 contents sessions (switch, for, while, do-while, array) / Implementation of 3 contents sessions
-~17/04/30 (w2)   | Completion of design of 6 contents sessions (function, pointer) / Implementation of week1 sessions
-~17/05/07 (w3)   | Completion of design of 6 contents sessions (Java : if, switch, for, while, do-while, array) / Implementation of week2 sessions
-~17/05/14 (w4)   | Completion of design of 6 contents sessions (Java : class) / Implementation of week3 sessions
-~17/05/18            | Preparation for Mid presentation (Sang-woo Noh)
+~17/05/07 (w2)   | Completion of design of 6 contents sessions (function, pointer) / Implementation of week1 sessions
+~17/05/14 (w3)   | Completion of design of 6 contents sessions (Java : if, switch, for, while, do-while, array) / Implementation of week2 sessions
+~17/05/18 (w4)   | Preparation for Mid presentation (Sang-woo Noh)
+~17/05/25        | Completion of design of 6 contents sessions (Java : class) / Implementation of week3 sessions
 
 ### Done 
 YY/MM/DD          |   Done
