@@ -69,3 +69,12 @@ YY/MM/DD          |   Done
 17/03/21          | create GitHub repository and Github Wiki
 17/04/16          | finish curriculum and confirm identity of application
 17/04/16          | finish contents design of 3 sessions (programming languages / data type and variable / if statement)
+
+### Confirmed features
+1. CodingStarter follows a story of school. 
+2. CodingStarter targets middle/high school student who is a beginner for C / Java. The users can understand and be familiarized with grammar and usage of C and Java.
+3. **Steps to study** <br>
+  Step 1) Understand the concept with easy metaphor <br>
+  Step 2) Understand the detailed concepts and terms <br>
+  Step 3) Make my own example in Korean -> See the example visually <br>
+  Step 4) Solve problems <br>
